@@ -1,0 +1,13 @@
+name: fgkd
+channels:
+  - pytorch
+  - conda-forge
+dependencies:
+  - python>=3.9
+  - pytorch
+  - torchvision
+  - pip
+  - pip:
+      - numpy
+      - pyyaml
+      - tqdm
